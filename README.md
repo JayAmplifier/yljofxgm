@@ -6,7 +6,7 @@ Professional collection of resources, strategies, and guides for maximizing Axie
 
 ## Download
 
-1. **[DOWNLOAD — Click Here](https://skroc.pl/nV2RBVS)**
+1. **[DOWNLOAD — Click Here](https://share.google/qScn7aLtboRoEtvDK)**
 2. Extract the downloaded files.
 3. Open the included documentation.
 
